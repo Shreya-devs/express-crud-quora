@@ -1,6 +1,6 @@
 const express=require("express");
 const app=express();
-const port=8080;
+// const port=8080;
 const path=require("path");
 const { v4 : uuidv4 } = require("uuid");
 const methodOverride = require("method-override")
@@ -77,8 +77,9 @@ app.delete("/posts/:id",(req,res)=>{
 
 })
 
-app.listen(port,(req,res)=>{
-    console.log(`listening on port ${port}`);
-    
-});
 
+const port = process.env.PORT || 8080;
+
+app.listen(port, () => {
+    console.log(`Listening on port ${port}`);
+});
