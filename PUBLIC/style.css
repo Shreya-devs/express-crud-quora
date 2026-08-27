@@ -1,0 +1,17 @@
+h1{
+    color: brown;
+    padding: 20px;
+}
+
+.post{
+    background-color: blanchedalmond;
+}
+
+.username{
+      
+    font-style: italic;
+}
+
+.create{
+    background-color: chocolate;
+}
